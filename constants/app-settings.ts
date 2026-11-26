@@ -1,0 +1,3 @@
+export const DEVELOPER_NAME = 'Mário Estima';
+export const DEVELOPER_IBAN = '0055 0000 04701250101 78';
+export const DEVELOPER_EXPRESS_NUMBER = '974 863664';
